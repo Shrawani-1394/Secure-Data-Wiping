@@ -1,0 +1,381 @@
+[2026-03-15 11:56:54] Algorithm selected: Zero Fill
+[2026-03-15 11:56:54] Folder selected: D:/TestData/Testdata
+[2026-03-15 11:56:54] File wiped: D:/TestData/Testdata\Unit II Notes.docx.pdf
+[2026-03-15 11:56:54] File wiped: D:/TestData/Testdata\UNIT-1 (2).pptx
+[2026-03-15 11:56:54] File wiped: D:/TestData/Testdata\QB.pdf
+[2026-03-15 11:56:55] File wiped: D:/TestData/Testdata\CAE 1CSS (1).pdf
+[2026-03-15 11:56:55] File wiped: D:/TestData/Testdata\Unit-3.pptx.pdf
+[2026-03-15 11:57:00] Total files wiped: 5
+[2026-03-15 11:57:00] --------------------------------------------------
+[2026-03-16 15:51:09] Algorithm selected: DoD 3 Pass
+[2026-03-16 15:51:09] Folder selected: D:/TestData/Testdata
+[2026-03-16 15:51:11] File wiped: D:/TestData/Testdata\Review 1 ppt B25.pdf
+[2026-03-16 15:51:12] File wiped: D:/TestData/Testdata\Review 2 PPT  B25.pdf
+[2026-03-16 15:51:13] File wiped: D:/TestData/Testdata\Review 2 PPT  (2).pdf
+[2026-03-16 15:51:14] File wiped: D:/TestData/Testdata\Review 2 PPT  (1).pdf
+[2026-03-16 15:51:36] File wiped: D:/TestData/Testdata\MyJobBPS.apk
+[2026-03-16 15:51:37] File wiped: D:/TestData/Testdata\Review 2 PPT .pdf
+[2026-03-16 15:51:39] File wiped: D:/TestData/Testdata\BIC Poster .pdf
+[2026-03-16 15:51:39] File wiped: D:/TestData/Testdata\Copyright (2).pdf
+[2026-03-16 15:51:40] File wiped: D:/TestData/Testdata\2026-02-24 14-35-22.pdf
+[2026-03-16 15:51:45] Total files wiped: 9
+[2026-03-16 15:51:45] --------------------------------------------------
+[2026-03-16 16:29:17] Algorithm selected: Zero Fill
+[2026-03-16 16:29:17] Folder selected: D:/TestData/Testdata
+[2026-03-16 16:29:18] File wiped: D:/TestData/Testdata\Review 1 ppt B25.pdf
+[2026-03-16 16:29:19] File wiped: D:/TestData/Testdata\Review 2 PPT  B25.pdf
+[2026-03-16 16:29:19] File wiped: D:/TestData/Testdata\Review 2 PPT  (2).pdf
+[2026-03-16 16:29:19] File wiped: D:/TestData/Testdata\Review 2 PPT  (1).pdf
+[2026-03-16 16:29:25] File wiped: D:/TestData/Testdata\MyJobBPS.apk
+[2026-03-16 16:29:26] File wiped: D:/TestData/Testdata\Review 2 PPT .pdf
+[2026-03-16 16:29:29] Total files wiped: 6
+[2026-03-16 16:29:29] --------------------------------------------------
+[2026-03-17 13:30:26] Algorithm selected: DoD 3 Pass
+[2026-03-17 13:30:26] Folder selected: D:/TestData/Testdata
+[2026-03-17 13:30:28] File wiped: D:/TestData/Testdata\Review 1 ppt B25.pdf
+[2026-03-17 13:30:29] File wiped: D:/TestData/Testdata\Review 2 PPT  B25.pdf
+[2026-03-17 13:30:30] File wiped: D:/TestData/Testdata\Review 2 PPT  (2).pdf
+[2026-03-17 13:30:32] File wiped: D:/TestData/Testdata\Review 2 PPT  (1).pdf
+[2026-03-17 13:30:53] File wiped: D:/TestData/Testdata\MyJobBPS.apk
+[2026-03-17 13:30:55] File wiped: D:/TestData/Testdata\Review 2 PPT .pdf
+[2026-03-17 13:30:57] File wiped: D:/TestData/Testdata\BIC Poster .pdf
+[2026-03-17 13:30:57] File wiped: D:/TestData/Testdata\Copyright (2).pdf
+[2026-03-17 13:30:59] File wiped: D:/TestData/Testdata\2026-02-24 14-35-22.pdf
+[2026-03-17 13:30:59] File wiped: D:/TestData/Testdata\Copyright (2).docx
+[2026-03-17 13:30:59] File wiped: D:/TestData/Testdata\Updated_NOC (1).docx
+[2026-03-17 13:31:05] Total files wiped: 11
+[2026-03-17 13:31:05] --------------------------------------------------
+[2026-03-18 11:05:16] Algorithm selected: Zero Fill
+[2026-03-18 11:05:16] Folder selected: D:/TestData/Testdata
+[2026-03-18 11:05:16] File wiped: D:/TestData/Testdata\Copyright (2).docx
+[2026-03-18 11:05:16] File wiped: D:/TestData/Testdata\Updated_NOC (1).docx
+[2026-03-18 11:05:17] File wiped: D:/TestData/Testdata\Start Application (1) (1).png
+[2026-03-18 11:05:17] File wiped: D:/TestData/Testdata\Start Application (1).png
+[2026-03-18 11:05:17] File wiped: D:/TestData/Testdata\Start Application.png
+[2026-03-18 11:05:17] File wiped: D:/TestData/Testdata\Copyright (1).docx
+[2026-03-18 11:05:17] File wiped: D:/TestData/Testdata\Copyright.docx
+[2026-03-18 11:05:17] File wiped: D:/TestData/Testdata\Updated_NOC.docx
+[2026-03-18 11:05:22] Total files wiped: 8
+[2026-03-18 11:05:22] --------------------------------------------------
+[2026-03-19 21:49:55] Algorithm selected: DoD 3 Pass
+[2026-03-19 21:49:55] Folder selected: D:/TestData/Testdata
+[2026-03-19 21:50:54] Algorithm selected: DoD 3 Pass
+[2026-03-19 21:50:54] Folder selected: D:/TestData/Testdata
+[2026-03-19 21:50:55] File wiped: D:/TestData/Testdata\Review 1 ppt B25.pdf
+[2026-03-19 21:50:57] File wiped: D:/TestData/Testdata\Review 2 PPT  B25.pdf
+[2026-03-19 21:50:58] File wiped: D:/TestData/Testdata\Review 2 PPT  (2).pdf
+[2026-03-19 21:50:59] File wiped: D:/TestData/Testdata\Review 2 PPT  (1).pdf
+[2026-03-19 21:51:20] File wiped: D:/TestData/Testdata\MyJobBPS.apk
+[2026-03-19 21:51:22] File wiped: D:/TestData/Testdata\Review 2 PPT .pdf
+[2026-03-19 21:51:23] File wiped: D:/TestData/Testdata\BIC Poster .pdf
+[2026-03-19 21:51:23] File wiped: D:/TestData/Testdata\Copyright (2).pdf
+[2026-03-19 21:51:34] Total files wiped: 8
+[2026-03-19 21:51:34] --------------------------------------------------
+[2026-03-23 11:48:58] Algorithm selected: Random Fill
+[2026-03-23 11:48:58] Folder selected: D:/TestData/Testdata
+[2026-03-23 11:48:58] File wiped: D:/TestData/Testdata\Alumni Registration Steps – Form 2026.docx
+[2026-03-23 11:48:58] File wiped: D:/TestData/Testdata\MAI-2026_Template.doc
+[2026-03-23 11:49:03] File wiped: D:/TestData/Testdata\iMocha.exe
+[2026-03-23 11:49:04] File wiped: D:/TestData/Testdata\secdoc.blackbook.docx
+[2026-03-23 11:49:04] File wiped: D:/TestData/Testdata\GH Raisoni_Shortlisted Candidates_Sapient.xlsx
+[2026-03-23 11:49:06] File wiped: D:/TestData/Testdata\DOC-20260226-WA0035_
+[2026-03-23 11:49:06] File wiped: D:/TestData/Testdata\Computer Networking Notes for Tech Placements.pdf
+[2026-03-23 11:49:45] Total files wiped: 7
+[2026-03-23 11:49:45] --------------------------------------------------
+[2026-03-24 15:31:44] Algorithm selected: DoD 3 Pass
+[2026-03-24 15:31:44] Folder selected: D:/TestData/Testdata
+[2026-03-24 15:31:44] File wiped: D:/TestData/Testdata\final research paper (1).docx
+[2026-03-24 15:31:46] File wiped: D:/TestData/Testdata\CGTAE2 - C-30.pdf
+[2026-03-24 15:31:47] File wiped: D:/TestData/Testdata\IS TAE 2.pdf
+[2026-03-24 15:31:51] File wiped: D:/TestData/Testdata\Supply-Chain-Management-The-Engine-of-Modern-Commerce.pptx
+[2026-03-24 15:31:58] Total files wiped: 4
+[2026-03-24 15:31:58] --------------------------------------------------
+[2026-03-25 10:36:25] Algorithm selected: DoD 3 Pass
+[2026-03-25 10:36:25] Folder selected: D:/TestData/Testdata
+[2026-03-25 10:36:25] File wiped: D:/TestData/Testdata\Alumni Registration Steps – Form 2026.docx
+[2026-03-25 10:36:25] File wiped: D:/TestData/Testdata\MAI-2026_Template.doc
+[2026-03-25 10:36:48] File wiped: D:/TestData/Testdata\iMocha.exe
+[2026-03-25 10:36:50] File wiped: D:/TestData/Testdata\secdoc.blackbook.docx
+[2026-03-25 10:36:50] File wiped: D:/TestData/Testdata\GH Raisoni_Shortlisted Candidates_Sapient.xlsx
+[2026-03-25 10:36:54] File wiped: D:/TestData/Testdata\DOC-20260226-WA0035_
+[2026-03-25 10:36:54] File wiped: D:/TestData/Testdata\Computer Networking Notes for Tech Placements.pdf
+[2026-03-25 10:37:30] Algorithm selected: DoD 3 Pass
+[2026-03-25 10:37:30] Folder selected: D:/TestData/Testdata
+[2026-03-25 10:43:37] Algorithm selected: DoD 3 Pass
+[2026-03-25 10:43:37] Folder selected: D:/TestData/Testdata
+[2026-03-25 10:43:37] File wiped: D:/TestData/Testdata\final research paper (1).docx
+[2026-03-25 10:43:38] File wiped: D:/TestData/Testdata\CGTAE2 - C-30.pdf
+[2026-03-25 10:43:40] File wiped: D:/TestData/Testdata\IS TAE 2.pdf
+[2026-03-25 10:43:44] File wiped: D:/TestData/Testdata\Supply-Chain-Management-The-Engine-of-Modern-Commerce.pptx
+[2026-03-25 11:16:06] Algorithm selected: Zero Fill
+[2026-03-25 11:16:06] Folder selected: D:/TestData/Testdata
+[2026-03-25 11:16:06] File wiped: D:/TestData/Testdata\Alumni Registration Steps – Form 2026.docx
+[2026-03-25 11:16:06] File wiped: D:/TestData/Testdata\MAI-2026_Template.doc
+[2026-03-25 11:16:12] File wiped: D:/TestData/Testdata\iMocha.exe
+[2026-03-25 11:16:13] File wiped: D:/TestData/Testdata\secdoc.blackbook.docx
+[2026-03-25 11:16:13] File wiped: D:/TestData/Testdata\GH Raisoni_Shortlisted Candidates_Sapient.xlsx
+[2026-03-25 11:16:14] File wiped: D:/TestData/Testdata\DOC-20260226-WA0035_
+[2026-03-25 11:16:14] File wiped: D:/TestData/Testdata\Computer Networking Notes for Tech Placements.pdf
+[2026-03-26 14:56:27] Algorithm selected: Random Fill
+[2026-03-26 14:56:27] Folder selected: D:/TestData/Testdata
+[2026-03-26 14:56:43] Algorithm selected: Random Fill
+[2026-03-26 14:56:43] Folder selected: D:/TestData/Testdata
+[2026-03-26 14:57:03] Algorithm selected: Random Fill
+[2026-03-26 14:57:03] Folder selected: D:/TestData
+[2026-03-26 15:14:37] Algorithm selected: Random Fill
+[2026-03-26 15:14:37] Folder selected: D:/TestData/Testdata
+[2026-03-26 15:14:37] File wiped: D:/TestData/Testdata\capgemini-placement-paper.pdf
+[2026-03-26 15:14:37] File wiped: D:/TestData/Testdata\Communication Assessment-1 (1).docx
+[2026-03-26 15:14:37] File wiped: D:/TestData/Testdata\Communication Assessment-1.pdf
+[2026-03-26 15:14:38] File wiped: D:/TestData/Testdata\[rtCamp] Associate Software Engineer Job Application Form 2026-2027.pdf
+[2026-03-26 15:14:38] File wiped: D:/TestData/Testdata\WhatsApp Image 2026-01-07 at 8.42.15 PM.jpeg
+[2026-03-26 15:14:38] File wiped: D:/TestData/Testdata\WhatsApp Image 2025-12-26 at 12.02.04 PM.jpeg
+[2026-03-26 15:25:04] Algorithm selected: Zero Fill
+[2026-03-26 15:25:04] Folder selected: D:/TestData/Testdata
+[2026-03-26 15:25:04] File wiped: D:/TestData/Testdata\Start Application (1) (1).png
+[2026-03-26 15:25:04] File wiped: D:/TestData/Testdata\Start Application (1).png
+[2026-03-26 15:25:04] File wiped: D:/TestData/Testdata\Start Application.png
+[2026-03-26 15:25:04] File wiped: D:/TestData/Testdata\Copyright (1).docx
+[2026-03-26 15:25:04] File wiped: D:/TestData/Testdata\Copyright.docx
+[2026-03-26 15:25:04] File wiped: D:/TestData/Testdata\Updated_NOC.docx
+[2026-03-26 15:25:05] File wiped: D:/TestData/Testdata\copyright accepted (1).pdf
+[2026-03-26 15:27:47] Total files wiped: 7
+[2026-03-26 15:27:47] --------------------------------------------------
+[2026-03-26 19:52:20] Algorithm selected: Zero Fill
+[2026-03-26 19:52:20] Folder selected: D:/TestData/Testdata
+[2026-03-26 19:52:21] File wiped: D:/TestData/Testdata\CGTAE2 - C-30 (1).pdf
+[2026-03-26 19:52:21] File wiped: D:/TestData/Testdata\NSF TAE 2 .pdf
+[2026-03-26 19:52:21] File wiped: D:/TestData/Testdata\NSF TAE 2 .png
+[2026-03-26 19:52:22] File wiped: D:/TestData/Testdata\CSS TAE2 C-30 Q2.pdf
+[2026-03-26 19:52:38] Total files wiped: 4
+[2026-03-26 19:52:38] --------------------------------------------------
+[2026-03-26 21:59:27] Algorithm selected: Zero Fill
+[2026-03-26 21:59:27] Folder selected: D:/TestData/Testdata
+[2026-03-26 21:59:28] File wiped: D:/TestData/Testdata\CGTAE2 - C-30 (1).pdf
+[2026-03-26 21:59:29] File wiped: D:/TestData/Testdata\NSF TAE 2 .pdf
+[2026-03-26 21:59:29] File wiped: D:/TestData/Testdata\NSF TAE 2 .png
+[2026-03-26 21:59:29] File wiped: D:/TestData/Testdata\CSS TAE2 C-30 Q2.pdf
+[2026-03-26 21:59:30] File wiped: D:/TestData/Testdata\Detailed-Study-of-Penetration-Testing-Tool-Metasploit.pptx
+[2026-03-26 21:59:31] File wiped: D:/TestData/Testdata\CSS TAE2 C-30 Q1.pdf
+[2026-03-26 21:59:44] Total files wiped: 6
+[2026-03-26 21:59:44] --------------------------------------------------
+[2026-03-27 11:02:08] Algorithm selected: Zero Fill
+[2026-03-27 11:02:08] Folder selected: D:/TestData/Testdata
+[2026-03-27 11:02:08] File wiped: D:/TestData/Testdata\Computer Networking Notes for Tech Placements.pdf
+[2026-03-27 11:02:22] Total files wiped: 1
+[2026-03-27 11:02:22] --------------------------------------------------
+[2026-03-27 11:22:07] Algorithm selected: Random Fill
+[2026-03-27 11:22:07] Folder selected: D:/TestData/Testdata
+[2026-03-27 11:22:08] File wiped: D:/TestData/Testdata\Detailed-Study-of-Penetration-Testing-Tool-Metasploit.pptx
+[2026-03-27 11:22:31] Total files wiped: 1
+[2026-03-27 11:22:31] --------------------------------------------------
+[2026-03-27 11:25:37] Algorithm selected: DoD 3 Pass
+[2026-03-27 11:25:37] Folder selected: D:/TestData/Testdata
+[2026-03-27 11:25:39] File wiped: D:/TestData/Testdata\Review 1 ppt B25.pdf
+[2026-03-27 11:25:52] Total files wiped: 1
+[2026-03-27 11:25:52] --------------------------------------------------
+[2026-03-27 11:28:17] Algorithm selected: Custom Multi Pass
+[2026-03-27 11:28:17] Folder selected: D:/TestData/Testdata
+[2026-03-27 11:28:19] File wiped: D:/TestData/Testdata\IS TAE 2.pdf
+[2026-03-27 11:28:28] Total files wiped: 1
+[2026-03-27 11:28:28] --------------------------------------------------
+[2026-04-09 11:39:13] Algorithm selected: DoD 3 Pass
+[2026-04-09 11:39:13] Folder selected: D:/TestData/Testdata
+[2026-04-09 11:39:14] Original Hash for D:/TestData/Testdata\Real-World-Applications-of-Digital-Signatures-in-E-Banking-and-E-Commerce.pptx: 5a3361bdbdda34dc377e8b29fb1849f097da8064dee6805e0c3bbf0f4c6f8e3b
+[2026-04-09 11:39:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:17] Original Hash for D:/TestData/Testdata\CGTAE2 - C-30 (1).pdf: 718fb0cfd03087c5f2c4cd37f9bed04bc8ae326549bb71174b531d3b30fd6891
+[2026-04-09 11:39:19] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:19] Original Hash for D:/TestData/Testdata\NSF TAE 2 .pdf: 0928417fb0de0f45abe4a5cd613fa2635020435a6cd64a92d5e60faa97cc23f7
+[2026-04-09 11:39:19] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:19] Original Hash for D:/TestData/Testdata\NSF TAE 2 .png: 594961cbc0fab53af19c3ca9bd211001fb7e9ddfbc7e4d06041cdc1155613d4f
+[2026-04-09 11:39:19] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:20] Original Hash for D:/TestData/Testdata\CSS TAE2 C-30 Q2.pdf: dd4c6a2e2b87befe404b90b3a04c64db65730e4844c06c706d0fe6963e5b4b98
+[2026-04-09 11:39:23] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:24] Original Hash for D:/TestData/Testdata\Detailed-Study-of-Penetration-Testing-Tool-Metasploit.pptx: 3befb051aca3090c1c964aa0b613c4393f68f91e2b81d58bf9655304af78d820
+[2026-04-09 11:39:26] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:26] Original Hash for D:/TestData/Testdata\CSS TAE2 C-30 Q1.pdf: 69a09d1d3e3c0321194763eddd1cc175f8ad74e6fdb55efe6987fecbe8fcf22e
+[2026-04-09 11:39:29] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 11:39:29] Original Hash for D:/TestData/Testdata\CGTAE2 - C-30.pdf: 718fb0cfd03087c5f2c4cd37f9bed04bc8ae326549bb71174b531d3b30fd6891
+[2026-04-09 11:39:30] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-09 13:36:52] Total files wiped: 8
+[2026-04-09 13:36:52] --------------------------------------------------
+[2026-04-10 13:01:54] Algorithm selected: Custom Multi Pass
+[2026-04-10 13:01:54] Folder selected: D:/TestData/Testdata
+[2026-04-10 13:01:54] Original Hash for D:/TestData/Testdata\CG Notes CAE 2 (3).pdf: 9bc8304043c667332decf135e03488f840accfca5aa0f15eb331a81976dafa2f
+[2026-04-10 13:01:54] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:01:54] Original Hash for D:/TestData/Testdata\CG Notes CAE 2 (2).pdf: 9bc8304043c667332decf135e03488f840accfca5aa0f15eb331a81976dafa2f
+[2026-04-10 13:01:55] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:01:55] Original Hash for D:/TestData/Testdata\CG Notes CAE 2 (1).pdf: 9bc8304043c667332decf135e03488f840accfca5aa0f15eb331a81976dafa2f
+[2026-04-10 13:01:55] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:01:55] Original Hash for D:/TestData/Testdata\UNIT-IV Revision Notes.docx.pdf: 0b1aa1c95545cafcbdb03d85ec114a5798028a199dd4c68b8de2b899a61518b6
+[2026-04-10 13:01:55] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:01:55] Original Hash for D:/TestData/Testdata\NSF UNIT 4 PPT.pptx.pdf: c511b668dcf43d952289ea68b8d0d9a162902b64d828c77092df5cc72a59b271
+[2026-04-10 13:01:56] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:01:56] Original Hash for D:/TestData/Testdata\UNIT-III Revision Notes.docx.pdf: d15b483a00706e648cd89e6dee0e09e860f0add3e4fe66fb803cedab0ecf298a
+[2026-04-10 13:01:56] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:01:56] Original Hash for D:/TestData/Testdata\UNIT -III PPT.pptx (1).pdf: d3d66ffaff43194efcb8aee348c722dfcce2ce7b2a9a42b6072db44a1f6f3eb5
+[2026-04-10 13:01:57] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:05:09] Total files wiped: 7
+[2026-04-10 13:05:09] --------------------------------------------------
+[2026-04-10 13:28:19] Algorithm selected: Custom Multi Pass
+[2026-04-10 13:28:19] Folder selected: D:/TestData/Testdata
+[2026-04-10 13:28:19] Original Hash for D:/TestData/Testdata\CG Notes CAE 2 (3).pdf: 9bc8304043c667332decf135e03488f840accfca5aa0f15eb331a81976dafa2f
+[2026-04-10 13:28:20] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:20] Original Hash for D:/TestData/Testdata\CG Notes CAE 2 (2).pdf: 9bc8304043c667332decf135e03488f840accfca5aa0f15eb331a81976dafa2f
+[2026-04-10 13:28:20] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:20] Original Hash for D:/TestData/Testdata\CG Notes CAE 2 (1).pdf: 9bc8304043c667332decf135e03488f840accfca5aa0f15eb331a81976dafa2f
+[2026-04-10 13:28:20] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:20] Original Hash for D:/TestData/Testdata\UNIT-IV Revision Notes.docx.pdf: 0b1aa1c95545cafcbdb03d85ec114a5798028a199dd4c68b8de2b899a61518b6
+[2026-04-10 13:28:21] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:21] Original Hash for D:/TestData/Testdata\NSF UNIT 4 PPT.pptx.pdf: c511b668dcf43d952289ea68b8d0d9a162902b64d828c77092df5cc72a59b271
+[2026-04-10 13:28:21] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:21] Original Hash for D:/TestData/Testdata\UNIT-III Revision Notes.docx.pdf: d15b483a00706e648cd89e6dee0e09e860f0add3e4fe66fb803cedab0ecf298a
+[2026-04-10 13:28:21] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:21] Original Hash for D:/TestData/Testdata\UNIT -III PPT.pptx (1).pdf: d3d66ffaff43194efcb8aee348c722dfcce2ce7b2a9a42b6072db44a1f6f3eb5
+[2026-04-10 13:28:22] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:22] Original Hash for D:/TestData/Testdata\UNIT -III PPT.pptx.pdf: d3d66ffaff43194efcb8aee348c722dfcce2ce7b2a9a42b6072db44a1f6f3eb5
+[2026-04-10 13:28:22] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:28:43] Total files wiped: 8
+[2026-04-10 13:28:43] --------------------------------------------------
+[2026-04-10 13:39:10] Algorithm selected: DoD 3 Pass
+[2026-04-10 13:39:10] Folder selected: D:/TestData
+[2026-04-10 13:39:10] Original Hash for D:/TestData\Testdata\Gemini_Generated_Image_rjp55lrjp55lrjp5.png: 67f6db4e0e38ee9cbe86752d9ff8bc5078a411d87db0d0092a4131b87bff9ffe
+[2026-04-10 13:39:12] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:39:12] Original Hash for D:/TestData\Testdata\open house ppt (1).pdf: 1c7d0043190039f4f1a5b359191c5ce947b232ca906da0c004382f1d14a00f1a
+[2026-04-10 13:39:13] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:39:13] Original Hash for D:/TestData\Testdata\report.docx: 017ee5cca28ec0fce4c837f14bc500767ca4ba52d68a00feab29a8622558af62
+[2026-04-10 13:39:13] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:39:13] Original Hash for D:/TestData\Testdata\Alumni Registration Steps – Form 2026 (1).docx: f19e9274f7889e377b69dc2cc87177158932ac2f6dddfe5c8276e459030b5244
+[2026-04-10 13:39:14] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:39:14] Original Hash for D:/TestData\Testdata\Repot Writing Guidelines (1).docx: 9f2c532465feb6dbff045386a2837d5817ec0a6067ba67698dadaee6050dcc3c
+[2026-04-10 13:39:14] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:39:14] Original Hash for D:/TestData\Testdata\Review 3 ppt B25 (1) (2).pdf: 86ed9b3b769f840194bb9795d95ec8f9991f79f3d555f046121a32886c80bd00
+[2026-04-10 13:39:15] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:39:15] Original Hash for D:/TestData\Testdata\Repot Writing Guidelines.docx: 9f2c532465feb6dbff045386a2837d5817ec0a6067ba67698dadaee6050dcc3c
+[2026-04-10 13:39:15] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:41:27] Total files wiped: 7
+[2026-04-10 13:41:27] --------------------------------------------------
+[2026-04-10 13:59:14] Algorithm selected: DoD 3 Pass
+[2026-04-10 13:59:14] Folder selected: D:/TestData/Testdata
+[2026-04-10 13:59:14] Original Hash for D:/TestData/Testdata\Gemini_Generated_Image_rjp55lrjp55lrjp5.png: 67f6db4e0e38ee9cbe86752d9ff8bc5078a411d87db0d0092a4131b87bff9ffe
+[2026-04-10 13:59:16] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:16] Original Hash for D:/TestData/Testdata\open house ppt (1).pdf: 1c7d0043190039f4f1a5b359191c5ce947b232ca906da0c004382f1d14a00f1a
+[2026-04-10 13:59:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:17] Original Hash for D:/TestData/Testdata\report.docx: 017ee5cca28ec0fce4c837f14bc500767ca4ba52d68a00feab29a8622558af62
+[2026-04-10 13:59:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:17] Original Hash for D:/TestData/Testdata\Alumni Registration Steps – Form 2026 (1).docx: f19e9274f7889e377b69dc2cc87177158932ac2f6dddfe5c8276e459030b5244
+[2026-04-10 13:59:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:17] Original Hash for D:/TestData/Testdata\Repot Writing Guidelines (1).docx: 9f2c532465feb6dbff045386a2837d5817ec0a6067ba67698dadaee6050dcc3c
+[2026-04-10 13:59:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:18] Original Hash for D:/TestData/Testdata\Review 3 ppt B25 (1) (2).pdf: 86ed9b3b769f840194bb9795d95ec8f9991f79f3d555f046121a32886c80bd00
+[2026-04-10 13:59:19] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:19] Original Hash for D:/TestData/Testdata\Repot Writing Guidelines.docx: 9f2c532465feb6dbff045386a2837d5817ec0a6067ba67698dadaee6050dcc3c
+[2026-04-10 13:59:19] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:19] Original Hash for D:/TestData/Testdata\USB Drive (D) - Shortcut.lnk: 51778db05de54597d507a5d395b3673b6d0517745417a5983899a908b099ab39
+[2026-04-10 13:59:19] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-04-10 13:59:37] Total files wiped: 8
+[2026-04-10 13:59:37] --------------------------------------------------
+[2026-05-15 01:57:41] Algorithm selected: Zero Fill
+[2026-05-15 01:57:41] Folder selected: D:/TestData/Testdata
+[2026-05-15 01:57:41] Original Hash for D:/TestData/Testdata\ICSIT 2026.pdf: 066a7a832852593bd728bb2bb95966cf14aadac47aeb165ef91d12293d9f4b4d
+[2026-05-15 01:57:41] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:42] Original Hash for D:/TestData/Testdata\NSF ALL CAE ANS.pdf: 0416d7d5288d61c7d4b867c38857e5988e6fcb8c1b527fbae414ab453b318aa0
+[2026-05-15 01:57:42] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:42] Original Hash for D:/TestData/Testdata\Unit-II (2).pptx: dfb02a2f885017ae9eb9722866ef0ae79cc85056b794f176ad84947eabacb37e
+[2026-05-15 01:57:42] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:42] Original Hash for D:/TestData/Testdata\UNIT-1 (4).pptx: 2b03a27596d092e33fb71ab53904aa0cdb8a3691e7f4fbdc4032393a549c9d11
+[2026-05-15 01:57:42] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:42] Original Hash for D:/TestData/Testdata\ICCUBEA CONFERENCE.pdf: 2409e4291fee25671e21a554b63fd6e0f1ad01f4284a0d93a5d269a3acf258e5
+[2026-05-15 01:57:42] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:42] Original Hash for D:/TestData/Testdata\Unit-1 (3) (2).pptx: cae132cd00e33dc2a936ede2dd70d8596f33d28f53f8bd4e80274f772961c8de
+[2026-05-15 01:57:43] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:43] Original Hash for D:/TestData/Testdata\Unit-5.pptx.pdf: 0296c4408653e73285f8c761f1229dcf556a9a85da3c4ad4016a6571bcde6bf8
+[2026-05-15 01:57:43] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:43] Original Hash for D:/TestData/Testdata\Unit-3.pptx (3).pdf: 251b48cd8881cd5d7cb71175ec07a06a9c6f93f47bd529b65d3680a92bcc97de
+[2026-05-15 01:57:43] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:43] Original Hash for D:/TestData/Testdata\IS ALL CAE ANS.pdf: a4cc19a53e362c4e57f702669f1a3e59cf4f002cfd728277042c25cab1c34e53
+[2026-05-15 01:57:43] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:43] Original Hash for D:/TestData/Testdata\icard.pdf: f303b456ad32b3921163ecf1050399bb49a8a0735fac9c26633bc8ea82d3c13e
+[2026-05-15 01:57:43] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 01:57:52] Total files wiped: 10
+[2026-05-15 01:57:52] --------------------------------------------------
+[2026-05-15 13:46:28] Algorithm selected: Custom Multi Pass
+[2026-05-15 13:46:28] Folder selected: D:/TestData/Testdata
+[2026-05-15 13:46:28] Original Hash for D:/TestData/Testdata\CG UNIT 2.pdf: 6b63bb3a20da561a60e8e23ac1737cf177f055ac2c324c87967a2ddadb43af2c
+[2026-05-15 13:46:28] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:28] Original Hash for D:/TestData/Testdata\CG PYQ ANS.pdf: da7afc6517acd7f1c015cfa539aa11841ea9cf909622d00c5640f8576448fa74
+[2026-05-15 13:46:29] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:29] Original Hash for D:/TestData/Testdata\CG ALL CAE ANS.pdf: 190c73d7cc2668b7c171a49767b754444cc90becdfd7a03a233341706efbe793
+[2026-05-15 13:46:29] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:29] Original Hash for D:/TestData/Testdata\NSF PYQ ES.pdf: f9b3107eaa4ac2c93c20bb28e71886cf90f3d3715f19903e2cc49711d195da25
+[2026-05-15 13:46:32] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:32] Original Hash for D:/TestData/Testdata\NSF ALL CAE ANS (1).pdf: 0416d7d5288d61c7d4b867c38857e5988e6fcb8c1b527fbae414ab453b318aa0
+[2026-05-15 13:46:33] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:33] Original Hash for D:/TestData/Testdata\ICSIT 2026.pdf: 066a7a832852593bd728bb2bb95966cf14aadac47aeb165ef91d12293d9f4b4d
+[2026-05-15 13:46:33] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:33] Original Hash for D:/TestData/Testdata\NSF ALL CAE ANS.pdf: 0416d7d5288d61c7d4b867c38857e5988e6fcb8c1b527fbae414ab453b318aa0
+[2026-05-15 13:46:33] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:33] Original Hash for D:/TestData/Testdata\Unit-II (2).pptx: dfb02a2f885017ae9eb9722866ef0ae79cc85056b794f176ad84947eabacb37e
+[2026-05-15 13:46:34] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:34] Original Hash for D:/TestData/Testdata\UNIT-1 (4).pptx: 2b03a27596d092e33fb71ab53904aa0cdb8a3691e7f4fbdc4032393a549c9d11
+[2026-05-15 13:46:35] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:35] Original Hash for D:/TestData/Testdata\ICCUBEA CONFERENCE.pdf: 2409e4291fee25671e21a554b63fd6e0f1ad01f4284a0d93a5d269a3acf258e5
+[2026-05-15 13:46:36] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:36] Original Hash for D:/TestData/Testdata\Unit-1 (3) (2).pptx: cae132cd00e33dc2a936ede2dd70d8596f33d28f53f8bd4e80274f772961c8de
+[2026-05-15 13:46:36] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:36] Original Hash for D:/TestData/Testdata\Unit-5.pptx.pdf: 0296c4408653e73285f8c761f1229dcf556a9a85da3c4ad4016a6571bcde6bf8
+[2026-05-15 13:46:36] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:36] Original Hash for D:/TestData/Testdata\icard.pdf: f303b456ad32b3921163ecf1050399bb49a8a0735fac9c26633bc8ea82d3c13e
+[2026-05-15 13:46:36] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:36] Original Hash for D:/TestData/Testdata\Unit-3.pptx (3).pdf: 251b48cd8881cd5d7cb71175ec07a06a9c6f93f47bd529b65d3680a92bcc97de
+[2026-05-15 13:46:37] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:37] Original Hash for D:/TestData/Testdata\IS ALL CAE ANS.pdf: a4cc19a53e362c4e57f702669f1a3e59cf4f002cfd728277042c25cab1c34e53
+[2026-05-15 13:46:37] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:37] Original Hash for D:/TestData/Testdata\GH Raisoni College of Engineering   Management   Pune.xlsx: 0f04f599cac48e8ddfc4256c5258cf161d12edbcabedac30b98a35825dbbdaa6
+[2026-05-15 13:46:37] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:37] Original Hash for D:/TestData/Testdata\Unit-2 (6) (2).pptx: 98570591e8a14b2b9c1ddeabde70638871707539790578f093e690782d21f919
+[2026-05-15 13:46:37] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:37] Original Hash for D:/TestData/Testdata\Unit-1 (3) (1).pptx: cae132cd00e33dc2a936ede2dd70d8596f33d28f53f8bd4e80274f772961c8de
+[2026-05-15 13:46:38] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 13:46:49] Total files wiped: 18
+[2026-05-15 13:46:49] --------------------------------------------------
+[2026-05-15 15:32:12] Algorithm selected: Custom Multi Pass
+[2026-05-15 15:32:12] Folder selected: D:/TestData/Testdata
+[2026-05-15 15:32:12] Original Hash for D:/TestData/Testdata\CG UNIT 2.pdf: 6b63bb3a20da561a60e8e23ac1737cf177f055ac2c324c87967a2ddadb43af2c
+[2026-05-15 15:32:12] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:12] Original Hash for D:/TestData/Testdata\CG PYQ ANS.pdf: da7afc6517acd7f1c015cfa539aa11841ea9cf909622d00c5640f8576448fa74
+[2026-05-15 15:32:13] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:13] Original Hash for D:/TestData/Testdata\CG ALL CAE ANS.pdf: 190c73d7cc2668b7c171a49767b754444cc90becdfd7a03a233341706efbe793
+[2026-05-15 15:32:13] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:14] Original Hash for D:/TestData/Testdata\NSF PYQ ES.pdf: f9b3107eaa4ac2c93c20bb28e71886cf90f3d3715f19903e2cc49711d195da25
+[2026-05-15 15:32:16] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:16] Original Hash for D:/TestData/Testdata\NSF ALL CAE ANS (1).pdf: 0416d7d5288d61c7d4b867c38857e5988e6fcb8c1b527fbae414ab453b318aa0
+[2026-05-15 15:32:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:17] Original Hash for D:/TestData/Testdata\ICSIT 2026.pdf: 066a7a832852593bd728bb2bb95966cf14aadac47aeb165ef91d12293d9f4b4d
+[2026-05-15 15:32:17] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:17] Original Hash for D:/TestData/Testdata\NSF ALL CAE ANS.pdf: 0416d7d5288d61c7d4b867c38857e5988e6fcb8c1b527fbae414ab453b318aa0
+[2026-05-15 15:32:18] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:18] Original Hash for D:/TestData/Testdata\Unit-II (2).pptx: dfb02a2f885017ae9eb9722866ef0ae79cc85056b794f176ad84947eabacb37e
+[2026-05-15 15:32:18] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:19] Original Hash for D:/TestData/Testdata\UNIT-1 (4).pptx: 2b03a27596d092e33fb71ab53904aa0cdb8a3691e7f4fbdc4032393a549c9d11
+[2026-05-15 15:32:20] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:20] Original Hash for D:/TestData/Testdata\ICCUBEA CONFERENCE.pdf: 2409e4291fee25671e21a554b63fd6e0f1ad01f4284a0d93a5d269a3acf258e5
+[2026-05-15 15:32:20] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:20] Original Hash for D:/TestData/Testdata\Unit-1 (3) (2).pptx: cae132cd00e33dc2a936ede2dd70d8596f33d28f53f8bd4e80274f772961c8de
+[2026-05-15 15:32:20] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:20] Original Hash for D:/TestData/Testdata\Unit-5.pptx.pdf: 0296c4408653e73285f8c761f1229dcf556a9a85da3c4ad4016a6571bcde6bf8
+[2026-05-15 15:32:21] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:21] Original Hash for D:/TestData/Testdata\icard.pdf: f303b456ad32b3921163ecf1050399bb49a8a0735fac9c26633bc8ea82d3c13e
+[2026-05-15 15:32:21] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:21] Original Hash for D:/TestData/Testdata\Unit-3.pptx (3).pdf: 251b48cd8881cd5d7cb71175ec07a06a9c6f93f47bd529b65d3680a92bcc97de
+[2026-05-15 15:32:21] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:21] Original Hash for D:/TestData/Testdata\IS ALL CAE ANS.pdf: a4cc19a53e362c4e57f702669f1a3e59cf4f002cfd728277042c25cab1c34e53
+[2026-05-15 15:32:22] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:22] Original Hash for D:/TestData/Testdata\GH Raisoni College of Engineering   Management   Pune.xlsx: 0f04f599cac48e8ddfc4256c5258cf161d12edbcabedac30b98a35825dbbdaa6
+[2026-05-15 15:32:22] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:22] Original Hash for D:/TestData/Testdata\Unit-2 (6) (2).pptx: 98570591e8a14b2b9c1ddeabde70638871707539790578f093e690782d21f919
+[2026-05-15 15:32:22] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:22] Original Hash for D:/TestData/Testdata\Unit-1 (3) (1).pptx: cae132cd00e33dc2a936ede2dd70d8596f33d28f53f8bd4e80274f772961c8de
+[2026-05-15 15:32:22] SUCCESS: File destroyed completely. Cannot regenerate hash.
+[2026-05-15 15:32:38] Total files wiped: 18
+[2026-05-15 15:32:38] --------------------------------------------------
